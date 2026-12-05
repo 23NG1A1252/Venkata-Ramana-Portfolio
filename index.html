@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ponnada Venkata Ramana | Generative AI & Python Backend Developer</title>
+<meta name="description" content="Portfolio of Ponnada Venkata Ramana, an Information Technology undergraduate specializing in Generative AI, RAG pipelines, Deep Learning and Python backend development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080D1A;--bg2:#111827;--card:#172033;--blue:#3B82F6;--purple:#8B5CF6;--tx:#F8FAFC;--tx2:#A8B5C9;--line:rgba(148,163,184,.18);--glass:rgba(8,13,26,.72);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#F8FAFC;--bg2:#EEF2F8;--card:#fff;--tx:#0F172A;--tx2:#475569;--line:rgba(15,23,42,.14);--glass:rgba(248,250,252,.8);--blue:#2563EB;--purple:#7C3AED}}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.15;margin:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:88px 0}
+section:nth-of-type(even){background:var(--bg2)}
+.h2{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
+.sub{color:var(--tx2);margin:10px 0 40px;max-width:60ch}
+.grad{background:linear-gradient(90deg,var(--blue),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--blue);box-shadow:0 10px 36px -14px var(--blue)}
+.grid{display:grid;gap:18px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.chip{display:inline-block;padding:5px 12px;border-radius:999px;border:1px solid var(--line);font-size:13px;color:var(--tx2);margin:0 6px 8px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--line);background:transparent;color:var(--tx);cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:linear-gradient(90deg,var(--blue),var(--purple));border:0;color:#fff;box-shadow:0 8px 24px -10px var(--purple)}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font:700 20px 'Space Grotesk',sans-serif}
+.links{display:flex;gap:4px;align-items:center}
+.links a{padding:8px 11px;border-radius:8px;font-size:14px;color:var(--tx2);transition:color .2s,background .2s}
+.links a:hover,.links a.on{color:var(--tx);background:rgba(59,130,246,.14)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:8px;width:42px;height:38px;font-size:20px;cursor:pointer}
+@media(max-width:980px){.burger{display:block}.links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);padding:10px 22px 18px;border-bottom:1px solid var(--line);display:none}.links.open{display:flex}}
+/* hero */
+#home{min-height:100vh;display:flex;align-items:center;padding-top:110px;position:relative;overflow:hidden;background:radial-gradient(900px 500px at 85% 20%,rgba(139,92,246,.22),transparent 60%),radial-gradient(700px 500px at 5% 90%,rgba(59,130,246,.2),transparent 60%),var(--bg)}
+#home .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+@media(max-width:860px){#home .wrap{grid-template-columns:1fr}.portrait{order:-1;margin:0 auto}}
+.hi{color:var(--tx2);font-size:18px}
+h1{font-size:clamp(38px,6.5vw,68px);font-weight:700;letter-spacing:-.03em;margin:6px 0 14px}
+.role{font:500 clamp(15px,2vw,19px)/1.5 'Space Grotesk',sans-serif;color:var(--blue)}
+.tag{font-size:clamp(18px,2.4vw,24px);font-weight:500;margin:18px 0 10px;max-width:30ch}
+.desc{color:var(--tx2);max-width:58ch;margin-bottom:28px}
+.reveal span{display:inline-block;opacity:0;transform:translateY(14px);animation:up .6s forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.portrait{position:relative;width:min(320px,80vw);aspect-ratio:1}
+.ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,var(--blue),var(--purple),var(--blue));animation:spin 14s linear infinite;padding:3px}
+.ring i{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--card);font:700 72px 'Space Grotesk',sans-serif;font-style:normal}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring i{animation:spin 14s linear infinite reverse;overflow:hidden}.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 18%;display:block}
+.float{position:absolute;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(8px);animation:fl 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.soc{display:flex;gap:12px;margin-top:26px;align-items:center;color:var(--tx2);font-size:14px;flex-wrap:wrap}
+/* timeline */
+.tl{position:relative;padding-left:28px;border-left:2px solid var(--line);display:grid;gap:18px}
+.tl .card{position:relative}
+.tl .card:before{content:"";position:absolute;left:-37px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px var(--bg2)}
+.meta{color:var(--tx2);font-size:14px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card ul{margin:10px 0 0;padding-left:18px;color:var(--tx2)}
+.card li{margin:3px 0}
+/* projects */
+.proj svg{width:100%;height:auto;border-radius:12px;background:var(--bg);margin-bottom:16px;border:1px solid var(--line)}
+.proj .cat{font-size:13px;color:var(--purple);font-weight:600}
+.more{max-height:0;overflow:hidden;transition:max-height .4s}
+.proj.open .more{max-height:420px}
+.proj button.btn{margin-top:12px;padding:8px 16px;font-size:14px}
+.note{font-size:13px;color:var(--tx2);margin-top:22px}
+.stroke{stroke:var(--blue);fill:none}
+.pulse{animation:pl 2.4s ease-in-out infinite}
+@keyframes pl{50%{opacity:.35}}
+/* misc */
+.cert{display:flex;gap:14px;align-items:center;padding:18px}
+.cert b{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;font-size:13px}
+.cert span{font-size:14px;line-height:1.4}
+.cert small{display:block;color:var(--tx2)}
+.q{font:500 clamp(18px,2.4vw,24px)/1.4 'Space Grotesk',sans-serif;max-width:40ch;margin:32px 0 0}
+form{display:grid;gap:14px}
+label{font-size:14px;color:var(--tx2);display:grid;gap:6px}
+input,textarea{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+input:focus,textarea:focus{border-color:var(--blue);outline:none}
+.err{color:#f87171;font-size:13px;min-height:1em}
+#fm{font-size:14px;margin:0}
+footer{padding:40px 0 48px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-start}
+footer a{color:var(--tx2);margin-right:14px;font-size:14px}
+footer a:hover{color:var(--tx)}
+#top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:0;background:var(--blue);color:#fff;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}
+#top.show{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal span,.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="#home">Ramana.dev</a><button class="burger" id="bg" aria-label="Open menu" aria-expanded="false">&#9776;</button><div class="links" id="lk"></div></div></nav>
+
+<section id="home"><div class="wrap">
+<div>
+<div class="hi">Hello, I’m</div>
+<h1 class="reveal" id="nm"></h1>
+<div class="role">Aspiring Generative AI Developer | Python Backend Developer | AI Enthusiast</div>
+<p class="tag">Building Intelligent Solutions with Generative AI, Deep Learning &amp; Python.</p>
+<p class="desc">I’m an Information Technology undergraduate passionate about Generative AI, Large Language Models, Deep Learning, and backend development. I enjoy transforming innovative ideas into intelligent applications using Python, RAG pipelines, LLMs, and modern AI technologies.</p>
+<a class="btn p" href="#projects">Explore my projects</a> <a class="btn" href="#contact">Get in touch</a> <a class="btn" href="assets/Ponnada_Venkata_Ramana_Resume.pdf" download>Download resume</a>
+<div class="soc"><a class="btn" href="mailto:ponnadavenkataramana286@gmail.com">Email me</a><span>LinkedIn and GitHub links will be added once available.</span></div>
+</div>
+<div class="portrait">
+<div class="ring"><i><img src="assets/profile.jpg" alt="Portrait of Ponnada Venkata Ramana" width="800" height="800"></i></div>
+<span class="float" aria-hidden="true" style="top:2%;left:-6%">Python</span><span class="float" aria-hidden="true" style="top:14%;right:-8%;animation-delay:.8s">LLM</span><span class="float" aria-hidden="true" style="top:46%;left:-14%;animation-delay:1.6s">RAG</span><span class="float" aria-hidden="true" style="top:52%;right:-14%;animation-delay:2.4s">Deep Learning</span><span class="float" aria-hidden="true" style="bottom:6%;left:2%;animation-delay:3.2s">AI</span><span class="float" aria-hidden="true" style="bottom:2%;right:0;animation-delay:4s">Machine Learning</span>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2 class="h2 rv">About me</h2><p class="sub rv">Passionate about building the future with AI.</p>
+<div class="grid g2" style="align-items:start">
+<div class="rv" style="color:var(--tx2)">
+<p>I am an Information Technology undergraduate at Usha Rama College of Engineering and Technology (2023–2027), specializing in Generative AI, Deep Learning, and Python backend development.</p>
+<p>I have hands-on experience developing Retrieval-Augmented Generation (RAG) pipelines, LLM-powered applications, prompt engineering solutions, and Recurrent Neural Networks.</p>
+<p>I enjoy exploring emerging AI technologies and building practical applications that solve real-world problems. My technical interests include Large Language Models, vector databases, semantic search, intelligent automation, and backend API development.</p>
+<p>I am currently seeking opportunities to contribute as an entry-level Generative AI Developer and grow as an AI engineer.</p>
+</div>
+<div class="grid" id="hl" style="grid-template-columns:1fr 1fr"></div>
+</div></div></section>
+
+<section id="education"><div class="wrap">
+<h2 class="h2 rv">My education</h2><p class="sub rv">Where I’ve studied.</p>
+<div class="tl">
+<div class="card rv"><h3>Bachelor of Technology (B.Tech), Information Technology</h3><div class="meta">Usha Rama College of Engineering and Technology, Vijayawada, Andhra Pradesh</div><div class="meta">2023–2027 &nbsp;|&nbsp; CGPA: 6.21</div></div>
+<div class="card rv"><h3>Intermediate (Class XII)</h3><div class="meta">Narayana Junior College</div><div class="meta">2021–2023</div></div>
+<div class="card rv"><h3>Secondary School (Class X)</h3><div class="meta">Sree Seven Hills E.M High School</div><div class="meta">2021 &nbsp;|&nbsp; 93%</div></div>
+</div></div></section>
+
+<section id="experience"><div class="wrap">
+<h2 class="h2 rv">Experience &amp; internships</h2><p class="sub rv">Internships and virtual training.</p>
+<div class="grid g2" id="ex"></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2 class="h2 rv">My technical skills</h2><p class="sub rv">Technologies and tools I work with.</p>
+<div class="grid g2" id="sk"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2 class="h2 rv">Featured projects</h2><p class="sub rv">Turning ideas into intelligent applications.</p>
+<div class="grid g3" id="pj"></div>
+<p class="note">Source code and demo links aren’t published yet, so no GitHub or live demo buttons are shown.</p>
+</div></section>
+
+<section id="certifications"><div class="wrap">
+<h2 class="h2 rv">Certifications &amp; learning</h2><p class="sub rv">Courses completed with Databricks, AWS, NPTEL, Celonis, Palo Alto Networks and Fortinet.</p>
+<div class="grid g3" id="ct"></div>
+</div></section>
+
+<section id="beyond"><div class="wrap">
+<h2 class="h2 rv">Beyond technical skills</h2>
+<div style="margin-top:32px" id="co" class="rv"></div>
+<p class="q rv">Technology is not just about writing code; it’s about thinking critically, collaborating effectively, and continuously learning.</p>
+<h3 style="margin:48px 0 14px;font-size:20px" class="rv">Languages</h3>
+<div class="rv"><span class="chip">English</span><span class="chip">Telugu</span><span class="chip">Hindi</span></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2 class="h2 rv">Let’s connect</h2><p class="sub rv">Have an interesting opportunity or project in mind? I’d love to connect and explore possibilities.</p>
+<div class="grid g2" style="align-items:start">
+<div class="card rv">
+<h3>Ponnada Venkata Ramana</h3>
+<p class="meta" style="margin:8px 0 18px">Vijayawada, Andhra Pradesh, India</p>
+<p style="margin:6px 0"><a href="mailto:ponnadavenkataramana286@gmail.com" class="grad">ponnadavenkataramana286@gmail.com</a></p>
+<p style="margin:6px 0 20px"><a href="tel:+918019200932" class="grad">+91 8019200932</a></p>
+<a class="btn p" href="mailto:ponnadavenkataramana286@gmail.com">Email</a> <a class="btn" href="tel:+918019200932">Call</a>
+</div>
+<form id="cf" class="card rv" novalidate>
+<label>Full name<input id="n" autocomplete="name"><span class="err" id="e1"></span></label>
+<label>Email address<input id="m" type="email" autocomplete="email"><span class="err" id="e2"></span></label>
+<label>Subject<input id="s"><span class="err" id="e3"></span></label>
+<label>Message<textarea id="g" rows="5"></textarea><span class="err" id="e4"></span></label>
+<button class="btn p" type="submit">Open in my email app</button>
+<p id="fm" role="status"></p>
+<p class="meta" style="margin:0;font-size:13px">This form prepares an email in your own mail app. Nothing is sent from this page.</p>
+</form>
+</div></div></section>
+
+<footer><div class="wrap">
+<div><b style="font-family:'Space Grotesk'">Ponnada Venkata Ramana</b><p class="meta" style="margin:6px 0">Building Intelligent Solutions with Generative AI.</p><p class="meta" style="margin:0">&copy; <span id="yr"></span> Ponnada Venkata Ramana</p></div>
+<div id="fl"></div>
+<div><a href="mailto:ponnadavenkataramana286@gmail.com">ponnadavenkataramana286@gmail.com</a></div>
+</div></footer>
+<button id="top" aria-label="Back to top">&uarr;</button>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+var NAV=[["home","Home"],["about","About"],["education","Education"],["experience","Experience"],["skills","Skills"],["projects","Projects"],["certifications","Certifications"],["contact","Contact"]];
+var lk=$("lk"),fl=$("fl");
+NAV.forEach(function(n){lk.innerHTML+='<a href="#'+n[0]+'" data-s="'+n[0]+'">'+n[1]+'</a>';fl.innerHTML+='<a href="#'+n[0]+'">'+n[1]+'</a>'});
+lk.innerHTML+='<a class="btn p" style="margin-left:8px;padding:8px 16px;color:#fff" href="assets/Ponnada_Venkata_Ramana_Resume.pdf" download>Download resume</a>';
+$("bg").onclick=function(){var o=lk.classList.toggle("open");this.setAttribute("aria-expanded",o)};
+lk.onclick=function(){lk.classList.remove("open")};
+$("nm").innerHTML="Ponnada Venkata Ramana".split(" ").map(function(w,i){return '<span style="animation-delay:'+(i*.15)+'s">'+w+'&nbsp;</span>'}).join("");
+$("yr").textContent=new Date().getFullYear();
+
+function cards(id,items,fn){$(id).innerHTML=items.map(fn).join("")}
+cards("hl",[["Generative AI","Building LLM-powered applications and RAG solutions."],["Deep Learning","Exploring neural networks and sequence modeling."],["Python Development","Developing backend applications and REST APIs."],["Problem Solving","Transforming technical challenges into practical solutions."]],function(a){return '<div class="card rv"><h3>'+a[0]+'</h3><p class="meta" style="margin:0">'+a[1]+'</p></div>'});
+
+cards("ex",[
+["Frontend and Backend Development Intern","",["Developed frontend UI components.","Built backend REST APIs.","Worked on database integration.","Implemented routing for web applications."]],
+["Cyber Security Virtual Intern","Palo Alto Networks &amp; AICTE EduSkills",["Hands-on training in network security.","Threat detection and firewall management.","Incident response, risk assessment and vulnerability analysis."]],
+["Process Mining &amp; AI Virtual Intern","Celonis Academy &amp; EduSkills Foundation",["Learned Process Mining concepts.","Worked with Action Flows.","Explored Process Query Language (PQL).","Studied data-driven workflow automation."]],
+["Flutter Mobile Development Workshop","",["Learned Flutter fundamentals.","Practiced Dart programming basics.","Explored cross-platform mobile UI development."]]],
+function(e){return '<div class="card rv"><h3>'+e[0]+'</h3>'+(e[1]?'<div class="meta">'+e[1]+'</div>':'')+'<ul>'+e[2].map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul></div>'});
+
+cards("sk",[
+["Programming languages",["Python","SQL","Java","Dart"]],
+["Generative AI &amp; LLM technologies",["Generative AI","Prompt Engineering","Retrieval-Augmented Generation (RAG)","Large Language Models (LLMs)","LangChain","Embeddings","FAISS","ChromaDB","Text Generation"]],
+["Machine learning &amp; deep learning",["Machine Learning","Deep Learning","Recurrent Neural Networks (RNNs)","Gradient Descent","Hypothesis Testing"]],
+["Cloud, data &amp; backend",["AWS","Databricks","Snowflake Data Warehousing","REST APIs","FastAPI","Flask","Flutter","Process Mining (PQL)"]]],
+function(s){return '<div class="card rv"><h3 style="margin-bottom:14px">'+s[0]+'</h3>'+s[1].map(function(x){return '<span class="chip">'+x+'</span>'}).join("")+'</div>'});
+
+var SV={
+a:'<svg viewBox="0 0 320 130" role="img" aria-label="PDF documents flow through embeddings into a vector database and then an AI answer"><g class="stroke" stroke-width="2"><rect x="12" y="38" width="38" height="50" rx="5"/><rect x="22" y="30" width="38" height="50" rx="5" fill="var(--card)"/><path d="M72 62h40"/><path d="M104 56l8 6-8 6"/><circle cx="140" cy="45" r="5"/><circle cx="160" cy="70" r="5"/><circle cx="136" cy="85" r="5"/><path d="M140 50l18 16M160 75l-20 8"/><path d="M178 62h30"/><path d="M200 56l8 6-8 6"/><ellipse cx="236" cy="42" rx="22" ry="8"/><path d="M214 42v38c0 5 10 9 22 9s22-4 22-9V42"/><path d="M270 62h14"/></g><rect class="pulse" x="286" y="44" width="28" height="36" rx="8" fill="var(--purple)"/><text x="300" y="67" fill="#fff" font-size="13" text-anchor="middle" font-family="Inter">AI</text></svg>',
+b:'<svg viewBox="0 0 320 130" role="img" aria-label="A natural language prompt converted into SQL and Python code"><rect x="14" y="16" width="292" height="98" rx="10" fill="var(--card)" stroke="var(--line)"/><text x="28" y="42" fill="var(--tx2)" font-size="12" font-family="Inter">Show customers with orders &gt; 100</text><path d="M28 54h264" stroke="var(--line)"/><text x="28" y="76" fill="var(--blue)" font-size="12" font-family="monospace">SELECT name FROM orders</text><text x="28" y="94" fill="var(--purple)" font-size="12" font-family="monospace">WHERE total &gt; 100;</text><rect class="pulse" x="270" y="86" width="8" height="14" fill="var(--blue)"/></svg>',
+c:'<svg viewBox="0 0 320 130" role="img" aria-label="Neural network nodes with sound waves and musical notes"><g class="stroke" stroke-width="1.5"><path d="M40 30L100 50M40 30L100 90M40 65L100 50M40 65L100 90M40 100L100 50M40 100L100 90"/></g><g fill="var(--blue)"><circle cx="40" cy="30" r="7"/><circle cx="40" cy="65" r="7"/><circle cx="40" cy="100" r="7"/></g><g fill="var(--purple)"><circle cx="100" cy="50" r="7"/><circle cx="100" cy="90" r="7"/></g><g stroke="var(--blue)" stroke-width="4" stroke-linecap="round" class="pulse"><path d="M150 55v20M164 40v50M178 50v30M192 35v60M206 55v20"/></g><g fill="var(--purple)" font-size="26" font-family="serif"><text x="240" y="50">&#9835;</text><text x="272" y="94">&#9834;</text></g></svg>'};
+var P=[
+["a","Generative AI","Enterprise Document Q&A Assistant Using RAG","Python | LangChain | Vector Database | LLM APIs","Engineered a Retrieval-Augmented Generation (RAG) pipeline to ingest PDF documents, generate semantic text embeddings, and store vector representations for low-latency similarity search. Implemented context-grounded prompt templates and REST API endpoints to deliver accurate, citation-backed responses while minimizing LLM hallucinations.",["PDF document ingestion","Semantic text embeddings","Vector database storage","Similarity-based retrieval","Context-grounded responses","Citation-backed answers","REST API integration"]],
+["b","LLM Application","Automated Code &amp; SQL Query Generator","Python | Prompt Engineering | REST APIs","Built an LLM-driven developer assistant utilizing structured few-shot prompting and chain-of-thought instructions to translate natural language prompts into validated SQL queries and Python snippets. Integrated backend validation checks and API routing to ensure clean, executable output formatting.",["Natural language input","AI-powered SQL generation","Python code generation","Structured few-shot prompting","Backend validation","REST API routing"]],
+["c","Deep Learning","Music-Generating Recurrent Neural Network","Python | Deep Learning | RNN","Developed and trained a sequence-modeling Recurrent Neural Network (RNN) in Python to generate musical sequences, applying sequential data preprocessing, gradient descent optimization, and model evaluation.",["Recurrent Neural Networks","Sequential data preprocessing","Model training","Gradient descent optimization","Musical sequence generation","Model evaluation"]]];
+cards("pj",P,function(p,i){return '<article class="card proj rv">'+SV[p[0]]+'<div class="cat">'+p[1]+'</div><h3>'+p[2]+'</h3><p class="meta" style="margin:6px 0 10px">'+p[3]+'</p><div class="more" id="mo'+i+'"><p style="color:var(--tx2);margin:0 0 10px">'+p[4]+'</p>'+p[5].map(function(x){return '<span class="chip">'+x+'</span>'}).join("")+'</div><button class="btn" data-i="'+i+'" aria-expanded="false" aria-controls="mo'+i+'">Learn more</button></article>'});
+$("pj").onclick=function(e){var b=e.target.closest("button");if(!b)return;var a=b.closest(".proj"),o=a.classList.toggle("open");b.setAttribute("aria-expanded",o);b.textContent=o?"Show less":"Learn more"};
+
+cards("ct",[["Generative AI Fundamentals","Databricks Academy","DB"],["Databricks Fundamentals","Databricks Academy","DB"],["Foundations of Prompt Engineering","AWS Skill Builder","AWS"],["AWS Cloud Practitioner Essentials","AWS Skill Builder","AWS"],["Deep Learning (NPTEL)","IIT Ropar","IIT"],["AI in Process Intelligence","Celonis Academy","CE"],["Cyber Security","Palo Alto Networks","PA"],["Network Security","Fortinet","FT"]],function(c){return '<div class="card cert rv"><b>'+c[2]+'</b><span>'+c[0]+'<small>'+c[1]+'</small></span></div>'});
+$("co").innerHTML=["Analytical Thinking","Problem Solving","Effective Communication","Team Collaboration","Adaptability","Leadership","Time Management"].map(function(x){return '<span class="chip" style="font-size:15px;padding:9px 16px">'+x+'</span>'}).join("");
+
+/* scroll reveal + spy + back to top */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay=(i%4)*70+"ms";io.observe(el)});
+var secs=NAV.map(function(n){return $(n[0])}),as=lk.querySelectorAll("a"),tp=$("top");
+function spy(){var y=scrollY+120,cur=0;secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});as.forEach(function(a,i){a.classList.toggle("on",i===cur)});tp.classList.toggle("show",scrollY>600)}
+addEventListener("scroll",spy,{passive:true});spy();
+tp.onclick=function(){scrollTo({top:0,behavior:"smooth"})};
+
+/* contact form: builds a mailto draft, claims no delivery */
+$("cf").onsubmit=function(e){e.preventDefault();
+var v={n:$("n").value.trim(),m:$("m").value.trim(),s:$("s").value.trim(),g:$("g").value.trim()},ok=true;
+function chk(id,c,t){$(id).textContent=c?"":t;if(c)ok=false}
+chk("e1",!v.n,"Enter your name.");chk("e2",!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.m),"Enter a valid email address.");chk("e3",!v.s,"Enter a subject.");chk("e4",v.g.length<10,"Write a message of at least 10 characters.");
+var f=$("fm");if(!ok){f.style.color="#f87171";f.textContent="Fix the highlighted fields and try again.";return}
+var a=document.createElement("a");a.href="mailto:ponnadavenkataramana286@gmail.com?subject="+encodeURIComponent(v.s)+"&body="+encodeURIComponent(v.g+"\n\nFrom: "+v.n+" ("+v.m+")");a.click();
+f.style.color="#34d399";f.textContent="Your email app should open with the message ready. Press send there to deliver it."};
+</script>
+</body>
+</html>
